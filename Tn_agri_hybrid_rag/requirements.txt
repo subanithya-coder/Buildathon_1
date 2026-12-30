@@ -1,0 +1,13 @@
+streamlit
+playwright
+html2text
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
+langchain-neo4j
+neo4j
+sentence-transformers
+faiss-cpu
